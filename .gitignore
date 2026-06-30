@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.vscode/
+
+.idea/
+
+*.log
+
+eval "$(ssh-agent -s)"
+eval "$(ssh-agent -s)".pub
